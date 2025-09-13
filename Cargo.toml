@@ -1,0 +1,17 @@
+[package]
+name = "Steganography-tool-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1.0", features = ["full"] }
+anyhow = "1.0"
+image = "0.24"
+chacha20poly1305 = "0.10"
+rand = "0.8"
+sha2 = "0.10"
+byteorder = "1.4"
+eframe = "0.22"
+rfd = "0.11"
+env_logger = "0.10"
+log = "0.4"
