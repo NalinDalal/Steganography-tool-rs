@@ -3,7 +3,7 @@ use image::DynamicImage;
 /// Embed bytes into an image using LSB on RGBA channels (skipping alpha for capacity if you prefer).
 /// The function will encode the length prefix (u32 big-endian) then the bytes.
 /// Returns a DynamicImage (PNG-capable) which you can then write to PNG.
-pub fn embed_data_in_png(mut img: DynamicImage, data: &[u8]) -> Result<DynamicImage> {
+pub fn embed_data_in_png(img: DynamicImage, data: &[u8]) -> Result<DynamicImage> {
     // convert to RGBA8
     let mut rgba = img.to_rgba8();
     let (w, h) = rgba.dimensions();
